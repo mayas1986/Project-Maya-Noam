@@ -27,3 +27,16 @@
 
 **AI Assistance:**
 - Used AI to review the SOURCE.md.
+
+## Week 6 - Automated Data Collection
+
+**Noam:**
+- Implemented and tested the collect.sh script for automated data collection.
+
+**Maya:**
+- Tested the script written by Noam and uploaded it to our shared GitHub repository.
+- Verified that the collected data matches the schema defined in SOURCE.md.
+
+**AI Assistance:**
+- Noam used ChatGPT to review the script and identify potential errors.
+- Maya used ChatGPT to verify that the collected data matches SOURCE.md.
