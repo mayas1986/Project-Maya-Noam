@@ -40,3 +40,17 @@
 **AI Assistance:**
 - Noam used ChatGPT to review the script and identify potential errors.
 - Maya used ChatGPT to verify that the collected data matches SOURCE.md.
+
+## Week 7 - Course Server and Scheduled Data Collection
+
+**Maya:**
+- Transferred the project to the course server using rsync.
+- Configured automatic data collection every 30 minutes using cron.
+- Verified the scheduled execution times and frequency.
+- Updated SOURCE.md and README.md.
+
+**Noam:**
+- Verified that the automatically collected data matches the schema defined in SOURCE.md.
+
+**AI Assistance:**
+- Maya used ChatGPT for cron configuration and reviewing SOURCE.md and README.md.
