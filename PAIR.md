@@ -54,3 +54,21 @@
 
 **AI Assistance:**
 - Maya used ChatGPT for cron configuration and reviewing SOURCE.md and README.md.
+
+## Week 8 - Improving Data Collection Reliability
+
+**Maya:**
+- Updated the collect.sh script to improve the reliability of automated data collection.
+- Modified the script to include retry attempts, a timeout, and a User-Agent.
+- Added conditions to ensure that only valid and complete data files are saved.
+- Implemented temporary file handling, error handling, and protection against overwriting existing raw data.
+- Updated the data collection script on the course server.
+**Noam:**
+- Reviewed the updated collect.sh script and verified its syntax.
+- Tested successful data collection and verified the collected data.
+- Created a separate testing environment and simulated a connection failure to test the script's error handling.
+- Verified that failed downloads returned the appropriate exit status without creating invalid raw data files or leaving temporary files behind.
+
+**AI Assistance:**
+- Maya used ChatGPT to review Bash syntax, clarify conditional statement syntax, and consult on suitable retry and delay values.
+- Noam used ChatGPT for technical guidance on setting up an isolated test environment and testing download failure handling.
